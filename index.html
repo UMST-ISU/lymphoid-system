@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Histology of the Lymphatic System — Quick Study MCQs</title>
+  <style>
+    :root{
+      --bg:#ffffff;
+      --card:#f0f7ff;
+      --text:#0b2740;
+      --accent:#0b5ea8;
+      --radius:14px;
+      --shadow:0 6px 18px rgba(0,0,0,.06);
+    }
+    html,body{margin:0;background:var(--bg);font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,"Helvetica Neue",Arial,sans-serif;color:var(--text);}
+    header{padding:20px 16px 8px;text-align:center;}
+    .logo{display:block;margin:0 auto 10px;max-width:160px;width:100%;height:auto;border-radius:12px;}
+    h1{margin:0;font-size:clamp(18px,3.6vw,30px);font-weight:800;line-height:1.2;}
+    .rule{width:min(280px,60%);height:4px;margin:10px auto 0;border-radius:999px;background:linear-gradient(90deg,var(--accent),transparent);}
+    .wrap{max-width:900px;margin:18px auto 32px;padding:0 16px;}
+    .note{font-size:14px;opacity:.8;text-align:center;margin-bottom:12px;}
+    .card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px;margin:16px 0;}
+    .q{font-weight:700;margin-bottom:10px;}
+    .opts{display:grid;grid-template-columns:1fr;gap:8px;}
+    .opt{background:#fff;border:2px solid transparent;border-radius:10px;padding:10px;cursor:pointer;text-align:left;}
+    .opt:hover{border-color:#d7e9ff;}
+    .opt.correct{border-color:#22c55e;background:#f0fff5;}
+    .opt.wrong{border-color:#ef4444;background:#fff5f5;}
+    .explain{font-size:14px;opacity:.95;margin-top:10px;display:none;}
+    .explain.show{display:block;}
+    footer{border-top:1px solid #e5eef9;margin-top:30px;padding:14px 16px;text-align:center;font-size:clamp(12px,2.8vw,14px);opacity:.85;}
+    a{color:var(--accent);text-decoration:none;}
+  </style>
+</head>
+<body>
+<header>
+  <img class="logo" src="./assets/logo.png" alt="EasyLearn Logo" />
+  <h1>Histology of the Lymphatic System — Quick Study MCQs</h1>
+  <div class="rule"></div>
+</header>
+
+<div class="wrap">
+  <div class="note">Educational mode — instant feedback, no grades or time limits.</div>
+  <div id="quizArea"></div>
+</div>
+
+<footer>
+  For more resources: <a href="mailto:easylearn.umst@gmail.com">easylearn.umst@gmail.com</a>
+</footer>
+
+<script>
+async function loadJSON(path){ const r = await fetch(path); return r.json(); }
+let Q = [];
+
+function renderQuiz(){
+  const area = document.getElementById('quizArea');
+  area.innerHTML = "";
+  Q.forEach((q,qi)=>{
+    const card = document.createElement('div'); card.className='card';
+    const qdiv = document.createElement('div'); qdiv.className='q'; qdiv.textContent = (qi+1)+". "+q.q;
+    const opts = document.createElement('div'); opts.className='opts';
+    const explain = document.createElement('div'); explain.className='explain'; explain.textContent = "Explanation: "+q.explanation;
+
+    q.options.forEach((optText, oi)=>{
+      const o = document.createElement('button'); o.type='button'; o.className='opt'; o.textContent = optText;
+      o.addEventListener('click', ()=>{
+        if(o.parentElement.classList.contains('answered')) return;
+        o.parentElement.classList.add('answered');
+        const isCorrect = (oi === q.answer_index);
+        if(isCorrect){ o.classList.add('correct'); }
+        else{ o.classList.add('wrong'); }
+        [...opts.children].forEach((btn, idx)=>{
+          if(idx === q.answer_index){ btn.classList.add('correct'); }
+          btn.disabled = true;
+        });
+        explain.classList.add('show');
+      });
+      opts.appendChild(o);
+    });
+
+    card.appendChild(qdiv);
+    card.appendChild(opts);
+    card.appendChild(explain);
+    area.appendChild(card);
+  });
+}
+
+async function init(){
+  Q = await loadJSON("questions.json");
+  renderQuiz();
+}
+init();
+</script>
+</body>
+</html>

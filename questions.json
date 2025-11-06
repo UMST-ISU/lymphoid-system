@@ -1,0 +1,112 @@
+[
+  {
+    "q": "Which statement best defines the lymphatic system?",
+    "options": [
+      "A network that circulates plasma proteins via arteries",
+      "Cells, tissues, and organs that monitor body surfaces/fluids and respond to non‑self antigens",
+      "A system producing only neutrophils for innate immunity",
+      "A vascular bed that exclusively returns blood to the heart"
+    ],
+    "answer_index": 1,
+    "explanation": "Monitors body surfaces/fluids and mounts immune responses to non‑self antigens."
+  },
+  {
+    "q": "Primary lymphoid organs are the main sites of:",
+    "options": [
+      "Antigen‑independent maturation of lymphocytes",
+      "Antigen‑dependent activation and memory formation",
+      "Filtration of blood antigens",
+      "Production of platelets"
+    ],
+    "answer_index": 0,
+    "explanation": "Thymus and bone marrow support antigen‑independent maturation."
+  },
+  {
+    "q": "Which of the following is a primary lymphoid organ?",
+    "options": [
+      "Spleen",
+      "Tonsil",
+      "Bone marrow",
+      "Appendix"
+    ],
+    "answer_index": 2,
+    "explanation": "Bone marrow (with thymus) is primary; spleen/tonsil/appendix are secondary (MALT or spleen)."
+  },
+  {
+    "q": "B‑cell–rich regions in a lymph node are typically found in the:",
+    "options": [
+      "Paracortex",
+      "Cortex follicles (lymphoid nodules)",
+      "Medullary sinuses",
+      "Hilum"
+    ],
+    "answer_index": 1,
+    "explanation": "Cortical follicles house B cells; paracortex is T‑cell predominant."
+  },
+  {
+    "q": "High endothelial venules (HEVs) enable:",
+    "options": [
+      "Lymph outflow from lymph nodes",
+      "Blood‑borne lymphocyte entry into lymph nodes",
+      "Filtration of erythrocytes in the spleen",
+      "Hormone secretion in the thymus"
+    ],
+    "answer_index": 1,
+    "explanation": "HEVs are the portal for lymphocytes to leave blood and enter lymph node paracortex."
+  },
+  {
+    "q": "Which is TRUE of the thymus?",
+    "options": [
+      "Contains germinal centers in the cortex",
+      "Has afferent lymphatic vessels",
+      "Shows Hassall’s corpuscles in the medulla and involutes with age",
+      "Filters blood antigens in red pulp"
+    ],
+    "answer_index": 2,
+    "explanation": "Hassall’s corpuscles and age‑related involution are characteristic; no afferent lymphatics; no GC."
+  },
+  {
+    "q": "The spleen primarily:",
+    "options": [
+      "Filters lymph and generates afferent lymph flow",
+      "Filters blood and lacks afferent lymphatics",
+      "Matures T cells in germinal centers",
+      "Forms the blood‑thymus barrier"
+    ],
+    "answer_index": 1,
+    "explanation": "Spleen filters blood; it has no afferent lymphatics."
+  },
+  {
+    "q": "White pulp of the spleen refers to:",
+    "options": [
+      "Sinusoids and Billroth’s cords",
+      "Periarteriolar lymphoid sheath and follicles around central arterioles",
+      "Capsule and trabeculae",
+      "Medullary cords and sinuses"
+    ],
+    "answer_index": 1,
+    "explanation": "White pulp = PALS (T cells) + follicles (B cells) encircling central arterioles."
+  },
+  {
+    "q": "Microfold (M) cells function to:",
+    "options": [
+      "Produce antibodies in lymph node medulla",
+      "Transcytose luminal antigens to underlying immune cells",
+      "Form the reticular fiber network",
+      "Create the blood‑thymus barrier"
+    ],
+    "answer_index": 1,
+    "explanation": "M cells deliver antigens from lumen to APCs in mucosal immune tissue."
+  },
+  {
+    "q": "A pale germinal center within a lymphatic nodule indicates:",
+    "options": [
+      "Inactive T‑cell region",
+      "Active B‑cell proliferation and selection",
+      "Accumulation of eosinophils",
+      "Site of platelet production"
+    ],
+    "answer_index": 1,
+    "explanation": "Germinal centers form after antigen stimulation and contain proliferating B lymphoblasts."
+  }
+]
